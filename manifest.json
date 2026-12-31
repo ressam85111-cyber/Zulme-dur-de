@@ -1,4 +1,4 @@
-{
+  {
   "name": "Zulme Dur De!",
   "short_name": "Zulme Dur De!",
   "description": "Bilinçli tüketim, boykot rehberi, Filistin ve Doğu Türkistan dayanışma ile İslami bilgi asistanı uygulaması.",
@@ -10,10 +10,10 @@
   "orientation": "portrait",
   "icons": [
     {
-      "src": "https://flaticon.com",
+      "src": "/Zulme-dur-de/icon.png",
       "sizes": "512x512",
       "type": "image/png",
-      "purpose": "any maskable"
+      "purpose": "any"
     }
   ]
 }
