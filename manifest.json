@@ -10,9 +10,9 @@
   "orientation": "portrait",
   "icons": [
     {
-      "src": "data:image/svg+xml;utf8,<svg xmlns='http://w3.org' viewBox='0 0 512 512'><rect width='512' height='512' rx='96' fill='%230b5e38'/><text x='50%25' y='55%25' font-size='260' text-anchor='middle' dominant-baseline='middle' fill='%23ffffff'>☪</text></svg>",
+      "src": "/Zulme-dur-de/icon.png",
       "sizes": "512x512",
-      "type": "image/svg+xml",
+      "type": "image/png",
       "purpose": "any"
     }
   ]
