@@ -2,15 +2,15 @@
   "name": "Zulme Dur De!",
   "short_name": "Zulme Dur De!",
   "description": "Bilinçli tüketim, boykot rehberi, Filistin ve Doğu Türkistan dayanışma ile İslami bilgi asistanı uygulaması.",
-  "start_url": "/Zulme-dur-de/",
-  "scope": "/Zulme-dur-de/",
+  "start_url": "./",
+  "scope": "./",
   "display": "standalone",
   "background_color": "#0b5e38",
   "theme_color": "#0b5e38",
   "orientation": "portrait",
   "icons": [
     {
-      "src": "/Zulme-dur-de/icon.png",
+      "src": "./icon.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
